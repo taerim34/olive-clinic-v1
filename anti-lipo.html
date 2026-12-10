@@ -1351,6 +1351,11 @@ body.is-authed .ba-lock{display:none}
 }
 /* Light-gray sections use white cards for clear separation. */
 .nd-block.band-w .nd-merit>li,.nd-block.band-w .nd-card{background:#fff}
+/* 지금 보는 메뉴 표시 — 머리말 마크업은 모든 페이지 같고 body 클래스로만 다름 */
+body.page-anti-lipo .gi[data-p~="anti-lipo"]>a::after{transform:scaleX(1)}
+body.page-anti-lipo .gnb-links a[data-p~="anti-lipo"]{color:var(--green)}
+body.page-anti-lipo .mg li a[data-p~="anti-lipo"]{color:var(--green);font-weight:700}
+body.page-anti-lipo .mg-link[data-p~="anti-lipo"]{color:var(--green)}
 </style>
 <style>
 /* 동안·리프팅 메뉴 비주얼(원본 페이스리프팅 상단 사진) */
@@ -1373,18 +1378,163 @@ body.is-authed .ba-lock{display:none}
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalClinic", "@id": "https://oliveclinic.com/#clinic", "name": "올리브성형외과", "alternateName": "Olive Plastic Surgery Clinic", "url": "https://oliveclinic.com/", "image": "https://oliveclinic.com/assets/og-image.jpg", "logo": "https://oliveclinic.com/assets/logo.png", "telephone": "+82-2-516-3323", "address": {"@type": "PostalAddress", "streetAddress": "강남대로 376 강남8258빌딩 8층", "addressLocality": "강남구", "addressRegion": "서울특별시", "addressCountry": "KR"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "10:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "16:00"}], "medicalSpecialty": "PlasticSurgery", "employee": {"@type": "Physician", "name": "반준섭", "jobTitle": "대표원장"}, "availableService": [{"@type": "MedicalProcedure", "name": "코성형"}, {"@type": "MedicalProcedure", "name": "코재수술"}, {"@type": "MedicalProcedure", "name": "눈성형"}, {"@type": "MedicalProcedure", "name": "동안·리프팅"}, {"@type": "MedicalProcedure", "name": "쁘띠성형"}, {"@type": "MedicalProcedure", "name": "가슴·체형"}, {"@type": "MedicalProcedure", "name": "안면윤곽"}], "sameAs": ["https://www.youtube.com/@OlivePlasticSurgery", "https://www.instagram.com/oliveps_official/", "https://blog.naver.com/oliveclinic", "https://cafe.naver.com/olive8258", "https://pf.kakao.com/_xmXWKE", "https://www.facebook.com/oliveclinic"]}, {"@type": "MedicalWebPage", "@id": "https://taerim34.github.io/olive-clinic-v1/anti-lipo.html#page", "url": "https://taerim34.github.io/olive-clinic-v1/anti-lipo.html", "name": "얼굴지방흡입 | 강남역 올리브성형외과", "description": "처진볼살·심술보·광대살·이중턱 얼굴지방흡입.", "inLanguage": "ko-KR", "isPartOf": {"@type": "WebSite", "@id": "https://oliveclinic.com/#site", "name": "올리브성형외과", "url": "https://oliveclinic.com/"}, "about": {"@type": "MedicalProcedure", "name": "얼굴지방흡입"}, "provider": {"@id": "https://oliveclinic.com/#clinic"}}]}</script>
 <meta name="robots" content="noindex, nofollow">
 </head>
-<body>
+<body class="page-anti-lipo">
 
 <header class="hd" id="hd">
   <div class="wrap">
     <a class="logo" href="index.html"><img src="assets/web-ebadd9d2ddcad32f.png" alt="Olive 올리브성형외과 Olive Plastic Surgery Clinic" width="315" height="52"></a>
     <nav class="gnb" aria-label="주 메뉴">
-      <a href="intro.html">올리브 소개</a>
-      <a href="nose.html" class="cur" aria-current="page">코성형</a>
-      <a href="index.html#principle">진료과목</a>
-      <a href="index.html#ba">전후사진</a>
-      <a href="index.html#tv">미디어</a>
-      <a href="#consult">상담·예약</a>
+      <div class="gi" data-p="intro doctor system tour location">
+        <a class="gnb-trigger" href="intro.html" aria-expanded="false" aria-controls="gnb-panel-0">올리브 소개</a>
+        <div class="gnb-panel" id="gnb-panel-0" hidden>
+          <div class="gnb-panel-inner">
+            <figure class="gnb-visual"><img src="assets/tour-01.jpg" alt="올리브성형외과 내부" loading="lazy"></figure>
+            <div class="gnb-intro"><p>ABOUT OLIVE</p><a href="intro.html">올리브 소개<svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+            <ul class="gnb-links">
+            <li><a href="intro.html" data-p="intro"><span>올리브 소개</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="doctor.html" data-p="doctor"><span>의료진 소개</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="system.html" data-p="system"><span>올리브 시스템</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="tour.html" data-p="tour"><span>올리브 둘러보기</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="location.html" data-p="location"><span>찾아오시는 길</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="gi" data-p="nose nose-olive nose-types nose-men nose-revision nose-natural nose-function nose-guide">
+        <a class="gnb-trigger" href="nose.html" aria-expanded="false" aria-controls="gnb-panel-1">코성형</a>
+        <div class="gnb-panel" id="gnb-panel-1" hidden>
+          <div class="gnb-panel-inner">
+            <figure class="gnb-visual"><img src="assets/nose-sv.jpg" alt="올리브 코성형" loading="lazy"></figure>
+            <div class="gnb-intro"><p>RHINOPLASTY</p><a href="nose.html">코성형<svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+            <ul class="gnb-links">
+            <li><a href="nose.html" data-p="nose"><span>올리브 코성형</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="nose-olive.html" data-p="nose-olive"><span>진단·안전 시스템</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="nose-types.html" data-p="nose-types"><span>유형별 코성형</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="nose-men.html" data-p="nose-men"><span>남자 코성형</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="nose-revision.html" data-p="nose-revision"><span>코재수술</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="nose-natural.html" data-p="nose-natural"><span>무보형물·자가조직</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="nose-function.html" data-p="nose-function"><span>기능성 코수술</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="nose-guide.html" data-p="nose-guide"><span>알쓸코잡</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="gi" data-p="eye-double eye-ptosis eye-canthus eye-upper eye-lower eye-dark eye-revision">
+        <a class="gnb-trigger" href="eye-double.html" aria-expanded="false" aria-controls="gnb-panel-2">눈성형</a>
+        <div class="gnb-panel" id="gnb-panel-2" hidden>
+          <div class="gnb-panel-inner">
+            <figure class="gnb-visual"><img src="assets/eye-rep-double.jpg" alt="올리브 눈성형" loading="lazy"></figure>
+            <div class="gnb-intro"><p>EYE SURGERY</p><a href="eye-double.html">눈성형<svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+            <ul class="gnb-links">
+            <li><a href="eye-double.html" data-p="eye-double"><span>쌍꺼풀</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="eye-ptosis.html" data-p="eye-ptosis"><span>눈매교정</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="eye-canthus.html" data-p="eye-canthus"><span>트임성형</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="eye-upper.html" data-p="eye-upper"><span>상안검성형</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="eye-lower.html" data-p="eye-lower"><span>하안검성형</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="eye-dark.html" data-p="eye-dark"><span>다크서클/눈밑지방</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="eye-revision.html" data-p="eye-revision"><span>눈재수술</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="gi" data-p="eye-upper anti-facelift anti-brow anti-thread anti-fat anti-lipo">
+        <a class="gnb-trigger" href="anti-facelift.html" aria-expanded="false" aria-controls="gnb-panel-3">동안·리프팅</a>
+        <div class="gnb-panel" id="gnb-panel-3" hidden>
+          <div class="gnb-panel-inner">
+            <figure class="gnb-visual"><img src="assets/anti-rep-facelift.jpg" alt="올리브 동안·리프팅" loading="lazy"></figure>
+            <div class="gnb-intro"><p>LIFTING</p><a href="anti-facelift.html">동안·리프팅<svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+            <ul class="gnb-links">
+            <li><a href="eye-upper.html" data-p="eye-upper"><span>중년 눈성형</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="anti-facelift.html" data-p="anti-facelift"><span>페이스리프팅</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="anti-brow.html" data-p="anti-brow"><span>이마거상술</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="anti-thread.html" data-p="anti-thread"><span>실리프팅</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="anti-fat.html" data-p="anti-fat"><span>지방이식</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="anti-lipo.html" data-p="anti-lipo"><span>얼굴지방흡입</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="gi" data-p="petit-botox petit-filler petit-skin petit-rejuran petit-juvelook">
+        <a class="gnb-trigger" href="petit-botox.html" aria-expanded="false" aria-controls="gnb-panel-4">쁘띠성형</a>
+        <div class="gnb-panel" id="gnb-panel-4" hidden>
+          <div class="gnb-panel-inner">
+            <figure class="gnb-visual"><img src="assets/petit-rep-botox.jpg" alt="올리브 쁘띠성형" loading="lazy"></figure>
+            <div class="gnb-intro"><p>PETIT</p><a href="petit-botox.html">쁘띠성형<svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+            <ul class="gnb-links">
+            <li><a href="petit-botox.html" data-p="petit-botox"><span>보톡스</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="petit-filler.html" data-p="petit-filler"><span>필러</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="petit-skin.html" data-p="petit-skin"><span>스킨보톡스</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="petit-rejuran.html" data-p="petit-rejuran"><span>리쥬란</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="petit-juvelook.html" data-p="petit-juvelook"><span>쥬베룩</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="gi" data-p="br-aug br-red br-lift br-nipple br-lipo br-mini">
+        <a class="gnb-trigger" href="br-aug.html" aria-expanded="false" aria-controls="gnb-panel-5">가슴·체형</a>
+        <div class="gnb-panel" id="gnb-panel-5" hidden>
+          <div class="gnb-panel-inner">
+            <figure class="gnb-visual"><img src="assets/br-rep-aug.jpg" alt="올리브 가슴·체형" loading="lazy"></figure>
+            <div class="gnb-intro"><p>BODY CONTOURING</p><a href="br-aug.html">가슴·체형<svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+            <ul class="gnb-links">
+            <li><a href="br-aug.html" data-p="br-aug"><span>가슴확대</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="br-red.html" data-p="br-red"><span>가슴축소</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="br-lift.html" data-p="br-lift"><span>처진가슴</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="br-nipple.html" data-p="br-nipple"><span>유두/유륜성형</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="br-lipo.html" data-p="br-lipo"><span>바디지방흡입</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="br-mini.html" data-p="br-mini"><span>미니지방흡입</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="gi" data-p="fc-square fc-zygoma fc-chin fc-jaw fc-mouth fc-forehead fc-nasal fc-twojaw">
+        <a class="gnb-trigger" href="fc-square.html" aria-expanded="false" aria-controls="gnb-panel-6">안면윤곽</a>
+        <div class="gnb-panel" id="gnb-panel-6" hidden>
+          <div class="gnb-panel-inner">
+            <figure class="gnb-visual"><img src="assets/consult.jpg" alt="올리브 맞춤 상담" loading="lazy"></figure>
+            <div class="gnb-intro"><p>FACIAL CONTOURING</p><a href="fc-square.html">안면윤곽<svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+            <ul class="gnb-links">
+            <li><a href="fc-square.html" data-p="fc-square"><span>사각턱</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="fc-zygoma.html" data-p="fc-zygoma"><span>광대축소</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="fc-chin.html" data-p="fc-chin"><span>무턱</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="fc-jaw.html" data-p="fc-jaw"><span>주걱턱</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="fc-mouth.html" data-p="fc-mouth"><span>돌출입</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="fc-forehead.html" data-p="fc-forehead"><span>이마성형</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="fc-nasal.html" data-p="fc-nasal"><span>귀족성형</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="fc-twojaw.html" data-p="fc-twojaw"><span>양악수술</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="gi" data-p="ba review">
+        <a class="gnb-trigger" href="ba.html" aria-expanded="false" aria-controls="gnb-panel-7">전후사진</a>
+        <div class="gnb-panel" id="gnb-panel-7" hidden>
+          <div class="gnb-panel-inner">
+            <figure class="gnb-visual"><img src="assets/consult.jpg" alt="올리브 상담 모습" loading="lazy"></figure>
+            <div class="gnb-intro"><p>BEFORE & AFTER</p><a href="ba.html">전후사진<svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+            <ul class="gnb-links">
+            <li><a href="ba.html" data-p="ba" data-menu="ba"><span>수술전후사진</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="review.html" data-p="review"><span>수술후기</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="gi" data-p="media notice notice-view event event-view blog blog-view">
+        <a class="gnb-trigger" href="media.html" aria-expanded="false" aria-controls="gnb-panel-8">미디어</a>
+        <div class="gnb-panel" id="gnb-panel-8" hidden>
+          <div class="gnb-panel-inner">
+            <figure class="gnb-visual"><img src="assets/surgery.jpg" alt="올리브 수술실" loading="lazy"></figure>
+            <div class="gnb-intro"><p>OLIVE MEDIA</p><a href="media.html">미디어<svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></div>
+            <ul class="gnb-links">
+            <li><a href="media.html" data-p="media"><span>올리브 미디어</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="notice.html" data-p="notice notice-view" data-menu="notice"><span>공지사항</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="event.html" data-p="event event-view" data-menu="event"><span>이벤트</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            <li><a href="blog.html" data-p="blog blog-view" data-menu="blog"><span>블로그</span><svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg></a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="gi gi-solo" data-p="counsel"><a class="gnb-trigger" href="counsel.html">상담·예약</a></div>
     </nav>
     <div class="util">
       <div class="lang">
@@ -1400,6 +1550,20 @@ body.is-authed .ba-lock{display:none}
     <button class="menu-btn" aria-label="메뉴 열기"><i></i><i></i><i></i></button>
   </div>
 </header>
+<div class="mnav" id="mnav"><div class="mnav-dim" data-close></div><div class="mnav-in" role="dialog" aria-modal="true" aria-label="전체 메뉴">
+  <div class="mnav-top"><a href="index.html"><img src="assets/web-ebadd9d2ddcad32f.png" alt="Olive 올리브성형외과" width="315" height="52"></a><button class="mnav-x" type="button" aria-label="메뉴 닫기" data-close>×</button></div>
+    <details class="mg"><summary>올리브 소개</summary><ul><li><a href="intro.html" data-p="intro">올리브 소개</a></li><li><a href="doctor.html" data-p="doctor">의료진 소개</a></li><li><a href="system.html" data-p="system">올리브 시스템</a></li><li><a href="tour.html" data-p="tour">올리브 둘러보기</a></li><li><a href="location.html" data-p="location">찾아오시는 길</a></li></ul></details>
+    <details class="mg"><summary>코성형</summary><ul><li><a href="nose.html" data-p="nose">올리브 코성형</a></li><li><a href="nose-olive.html" data-p="nose-olive">진단·안전 시스템</a></li><li><a href="nose-types.html" data-p="nose-types">유형별 코성형</a></li><li><a href="nose-men.html" data-p="nose-men">남자 코성형</a></li><li><a href="nose-revision.html" data-p="nose-revision">코재수술</a></li><li><a href="nose-natural.html" data-p="nose-natural">무보형물·자가조직</a></li><li><a href="nose-function.html" data-p="nose-function">기능성 코수술</a></li><li><a href="nose-guide.html" data-p="nose-guide">알쓸코잡</a></li></ul></details>
+    <details class="mg"><summary>눈성형</summary><ul><li><a href="eye-double.html" data-p="eye-double">쌍꺼풀</a></li><li><a href="eye-ptosis.html" data-p="eye-ptosis">눈매교정</a></li><li><a href="eye-canthus.html" data-p="eye-canthus">트임성형</a></li><li><a href="eye-upper.html" data-p="eye-upper">상안검성형</a></li><li><a href="eye-lower.html" data-p="eye-lower">하안검성형</a></li><li><a href="eye-dark.html" data-p="eye-dark">다크서클/눈밑지방</a></li><li><a href="eye-revision.html" data-p="eye-revision">눈재수술</a></li></ul></details>
+    <details class="mg"><summary>동안·리프팅</summary><ul><li><a href="eye-upper.html" data-p="eye-upper">중년 눈성형</a></li><li><a href="anti-facelift.html" data-p="anti-facelift">페이스리프팅</a></li><li><a href="anti-brow.html" data-p="anti-brow">이마거상술</a></li><li><a href="anti-thread.html" data-p="anti-thread">실리프팅</a></li><li><a href="anti-fat.html" data-p="anti-fat">지방이식</a></li><li><a href="anti-lipo.html" data-p="anti-lipo">얼굴지방흡입</a></li></ul></details>
+    <details class="mg"><summary>쁘띠성형</summary><ul><li><a href="petit-botox.html" data-p="petit-botox">보톡스</a></li><li><a href="petit-filler.html" data-p="petit-filler">필러</a></li><li><a href="petit-skin.html" data-p="petit-skin">스킨보톡스</a></li><li><a href="petit-rejuran.html" data-p="petit-rejuran">리쥬란</a></li><li><a href="petit-juvelook.html" data-p="petit-juvelook">쥬베룩</a></li></ul></details>
+    <details class="mg"><summary>가슴·체형</summary><ul><li><a href="br-aug.html" data-p="br-aug">가슴확대</a></li><li><a href="br-red.html" data-p="br-red">가슴축소</a></li><li><a href="br-lift.html" data-p="br-lift">처진가슴</a></li><li><a href="br-nipple.html" data-p="br-nipple">유두/유륜성형</a></li><li><a href="br-lipo.html" data-p="br-lipo">바디지방흡입</a></li><li><a href="br-mini.html" data-p="br-mini">미니지방흡입</a></li></ul></details>
+    <details class="mg"><summary>안면윤곽</summary><ul><li><a href="fc-square.html" data-p="fc-square">사각턱</a></li><li><a href="fc-zygoma.html" data-p="fc-zygoma">광대축소</a></li><li><a href="fc-chin.html" data-p="fc-chin">무턱</a></li><li><a href="fc-jaw.html" data-p="fc-jaw">주걱턱</a></li><li><a href="fc-mouth.html" data-p="fc-mouth">돌출입</a></li><li><a href="fc-forehead.html" data-p="fc-forehead">이마성형</a></li><li><a href="fc-nasal.html" data-p="fc-nasal">귀족성형</a></li><li><a href="fc-twojaw.html" data-p="fc-twojaw">양악수술</a></li></ul></details>
+    <details class="mg"><summary>전후사진</summary><ul><li><a href="ba.html" data-p="ba" data-menu="ba">수술전후사진</a></li><li><a href="review.html" data-p="review">수술후기</a></li></ul></details>
+    <details class="mg"><summary>미디어</summary><ul><li><a href="media.html" data-p="media">올리브 미디어</a></li><li><a href="notice.html" data-p="notice notice-view" data-menu="notice">공지사항</a></li><li><a href="event.html" data-p="event event-view" data-menu="event">이벤트</a></li><li><a href="blog.html" data-p="blog blog-view" data-menu="blog">블로그</a></li></ul></details>
+    <a class="mg mg-link" href="counsel.html" data-p="counsel">상담·예약</a>
+  <div class="mnav-cta"><a href="tel:025163323">전화 02.516.3323</a><a class="go" href="#consult" data-close>상담 신청</a></div>
+</div></div>
 
 <main id="top" class="nose-page sub-page">
 <section class="sv">
@@ -1453,20 +1617,7 @@ body.is-authed .ba-lock{display:none}
   </div>
 </footer>
 
-<aside class="quick" aria-label="빠른 메뉴">
-  <a class="tel" href="tel:025163323"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>전화상담<b>02.516.3323</b></a>
-  <a class="kakao" href="#"><svg viewBox="0 0 24 24"><path d="M12 4C7 4 3 7.2 3 11c0 2.4 1.6 4.6 4 5.8L6 21l4.3-2.8c.6.1 1.1.1 1.7.1 5 0 9-3.2 9-7.1S17 4 12 4z"/></svg>카톡상담</a>
-  <a href="counsel.html#consult"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>상담신청</a>
-  <a href="https://naver.me/5re1B4Gj" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="1"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>네이버예약</a>
-  <a href="index.html#location"><svg viewBox="0 0 24 24"><path d="M12 21s7-6.2 7-11.5A7 7 0 0 0 5 9.5C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>오시는길</a>
-  <a class="top" href="#top">TOP</a>
-</aside>
 
-<nav class="mbar" aria-label="모바일 빠른 메뉴">
-  <a href="tel:025163323">전화</a>
-  <a class="kakao" href="#">카카오톡</a>
-  <a class="go" href="#consult">상담 예약</a>
-</nav>
 
 <script>
   const hd=document.getElementById('hd');
@@ -1479,37 +1630,9 @@ document.querySelectorAll('.nose-mobile-nav a').forEach(a=>a.addEventListener('c
   if(menuButton)menuButton.addEventListener('click',()=>{const nav=document.querySelector('.nose-mobile-nav');nav.open=!nav.open;});
 </script>
 <script>
-/* 올리브 시안 공통 메뉴 — 모든 페이지가 같이 씀. build.py 가 각 페이지에 넣는다.
-   메뉴 구성은 아래 MENU 한 곳만 고치면 PC 펼침 메뉴·모바일 전체 메뉴가 함께 바뀐다.
+/* 올리브 시안 공통 동작 — 메뉴 글은 HTML(머리말)에 있고, 여기서는 열고 닫기만 맡는다.
    (수술 과목·전후사진·미디어·상담예약 하위는 원래 올리브 사이트 메뉴 이름. 페이지가 생기면 주소만 바꾸면 됨) */
 (() => {
-  const MENU = [
-    { t: "올리브 소개", h: "intro.html", items: [
-      ["올리브 소개", "intro.html"], ["의료진 소개", "doctor.html"], ["올리브 시스템", "system.html"],
-      ["올리브 둘러보기", "tour.html"], ["찾아오시는 길", "location.html"]] },
-    { t: "코성형", h: "nose.html", items: [
-      ["올리브 코성형", "nose.html"], ["진단·안전 시스템", "nose-olive.html"], ["유형별 코성형", "nose-types.html"], ["남자 코성형", "nose-men.html"], ["코재수술", "nose-revision.html"],
-      ["무보형물·자가조직", "nose-natural.html"], ["기능성 코수술", "nose-function.html"], ["알쓸코잡", "nose-guide.html"]] },
-    // 수술 과목은 원래 사이트처럼 각각 상단 메뉴로(하위 이름도 원본 /js/sitemap.js 그대로, 페이지가 생기면 주소만 바꿈)
-    { t: "눈성형", h: "eye-double.html", items: [
-      ["쌍꺼풀", "eye-double.html"], ["눈매교정", "eye-ptosis.html"], ["트임성형", "eye-canthus.html"], ["상안검성형", "eye-upper.html"], ["하안검성형", "eye-lower.html"], ["다크서클/눈밑지방", "eye-dark.html"], ["눈재수술", "eye-revision.html"]] },
-    { t: "동안·리프팅", h: "anti-facelift.html", items: [
-      ["중년 눈성형", "eye-upper.html"], ["페이스리프팅", "anti-facelift.html"], ["이마거상술", "anti-brow.html"], ["실리프팅", "anti-thread.html"], ["지방이식", "anti-fat.html"], ["얼굴지방흡입", "anti-lipo.html"]] },
-    { t: "쁘띠성형", h: "petit-botox.html", items: [
-      ["보톡스", "petit-botox.html"], ["필러", "petit-filler.html"], ["스킨보톡스", "petit-skin.html"], ["리쥬란", "petit-rejuran.html"], ["쥬베룩", "petit-juvelook.html"]] },
-    { t: "가슴·체형", h: "br-aug.html", items: [
-      ["가슴확대", "br-aug.html"], ["가슴축소", "br-red.html"], ["처진가슴", "br-lift.html"], ["유두/유륜성형", "br-nipple.html"], ["바디지방흡입", "br-lipo.html"], ["미니지방흡입", "br-mini.html"]] },
-    { t: "안면윤곽", h: "fc-square.html", items: [
-      ["사각턱", "fc-square.html"], ["광대축소", "fc-zygoma.html"], ["무턱", "fc-chin.html"], ["주걱턱", "fc-jaw.html"], ["돌출입", "fc-mouth.html"], ["이마성형", "fc-forehead.html"], ["귀족성형", "fc-nasal.html"], ["양악수술", "fc-twojaw.html"]] },
-    { t: "전후사진", h: "ba.html", items: [["수술전후사진", "ba.html"], ["수술후기", "review.html"]] },
-    // 미디어·상담·예약은 하위 메뉴 없이 바로 그 페이지로(미디어는 페이지 안 탭, 상담 유형은 신청서 안에서 고름)
-    { t: "미디어", h: "media.html", items: [] },
-    { t: "상담·예약", h: "counsel.html", items: [] },
-  ];
-  const page = location.pathname.split("/").pop() || "index.html";
-  const file = h => h.split("#")[0];
-  const isCurGroup = g => page !== "index.html" && (g.items.length ? g.items.some(i => file(i[1]) === page) : file(g.h) === page);
-  const isCurItem = h => file(h) === page && !h.includes("#") && page !== "index.html";
 
   // 서브 탭(.snb)이 화면보다 길면(모바일) 현재 탭이 보이도록 가운데로 끌어온다
   const snbOn = document.querySelector(".snb a.on");
@@ -1639,29 +1762,6 @@ document.querySelectorAll('.nose-mobile-nav a').forEach(a=>a.addEventListener('c
   // ---- PC: 선택한 메뉴 한 개만 소개하는 이미지형 펼침 메뉴 ----
   const gnb = hd.querySelector(".gnb");
   if (gnb) {
-    const visuals = [
-      ["assets/tour-01.jpg", "ABOUT OLIVE", "올리브성형외과 내부"],
-      ["assets/nose-sv.jpg", "RHINOPLASTY", "올리브 코성형"],
-      ["assets/eye-rep-double.jpg", "EYE SURGERY", "올리브 눈성형"],
-      ["assets/anti-rep-facelift.jpg", "LIFTING", "올리브 동안·리프팅"],
-      ["assets/petit-rep-botox.jpg", "PETIT", "올리브 쁘띠성형"],
-      ["assets/br-rep-aug.jpg", "BODY CONTOURING", "올리브 가슴·체형"],
-      ["assets/consult.jpg", "FACIAL CONTOURING", "올리브 맞춤 상담"],
-      ["assets/consult.jpg", "BEFORE & AFTER", "올리브 상담 모습"],
-      ["assets/surgery.jpg", "OLIVE MEDIA", "올리브 수술실"],
-      ["assets/st-consult.jpg", "CONSULTATION", "올리브 진료 상담"]
-    ];
-    const arrow = '<svg class="ui-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16m-6-6 6 6-6 6"/></svg>';
-    gnb.innerHTML = MENU.map((g, n) => !g.items.length ? `<div class="gi gi-solo${isCurGroup(g) ? " cur" : ""}"><a class="gnb-trigger" href="${g.h}"${isCurGroup(g) ? ' aria-current="page"' : ""}>${g.t}</a></div>` : `<div class="gi${isCurGroup(g) ? " cur" : ""}">
-      <a class="gnb-trigger" href="${g.h}" aria-expanded="false" aria-controls="gnb-panel-${n}"${isCurGroup(g) ? ' aria-current="true"' : ""}>${g.t}</a>
-      <div class="gnb-panel" id="gnb-panel-${n}" hidden>
-        <div class="gnb-panel-inner">
-          <figure class="gnb-visual"><img src="${visuals[n][0]}" alt="${visuals[n][2]}" loading="lazy"></figure>
-          <div class="gnb-intro"><p>${visuals[n][1]}</p><a href="${g.h}">${g.t}${arrow}</a></div>
-          <ul class="gnb-links">${g.items.map(i => `<li><a href="${i[1]}"${isCurItem(i[1]) ? ' class="on" aria-current="page"' : ""}><span>${i[0]}</span>${arrow}</a></li>`).join("")}</ul>
-        </div>
-      </div>
-    </div>`).join("");
     const groups = [...gnb.querySelectorAll(".gi")];
     let active = null;
     const close = () => {
@@ -1716,16 +1816,10 @@ document.querySelectorAll('.nose-mobile-nav a').forEach(a=>a.addEventListener('c
   // ---- 모바일: 오른쪽에서 열리는 전체 메뉴(그룹별 펼침) ----
   const btn = hd.querySelector(".menu-btn");
   if (btn) {
-    const nav = document.createElement("div");
-    nav.className = "mnav";
-    nav.id = "mnav";
-    nav.innerHTML = `<div class="mnav-dim" data-close></div><div class="mnav-in" role="dialog" aria-modal="true" aria-label="전체 메뉴">
-      <div class="mnav-top"><a href="index.html"><img src="${hd.querySelector(".logo img").getAttribute("src")}" alt="Olive 올리브성형외과" width="315" height="52"></a><button class="mnav-x" type="button" aria-label="메뉴 닫기" data-close>×</button></div>
-      ${MENU.map(g => !g.items.length ? `<a class="mg mg-link" href="${g.h}"${isCurGroup(g) ? ' aria-current="page"' : ""}>${g.t}</a>` : `<details class="mg"${isCurGroup(g) ? " open" : ""}><summary>${g.t}</summary><ul>${
-        g.items.map(i => `<li><a href="${i[1]}"${isCurItem(i[1]) ? ' class="on" aria-current="page"' : ""}>${i[0]}</a></li>`).join("")}</ul></details>`).join("")}
-      <div class="mnav-cta"><a href="tel:025163323">전화 02.516.3323</a><a class="go" href="#consult" data-close>상담 신청</a></div>
-    </div>`;
-    document.body.append(nav);
+    const nav = document.getElementById("mnav");
+    const cur = (document.body.className.match(/page-(\S+)/) || [])[1];
+    const curG = cur && [...nav.querySelectorAll("details.mg")].find(d => d.querySelector(`a[data-p~="${cur}"]`));
+    if (curG) curG.open = true;
     btn.setAttribute("aria-controls", "mnav");
     btn.setAttribute("aria-expanded", "false");
     const set = on => { document.body.classList.toggle("nav-open", on); btn.setAttribute("aria-expanded", on); if (on) nav.querySelector(".mnav-x").focus(); };
